@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GREEN LEAF — Чай и кофе</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Верхняя навигация -->
+    <header class="header">
+
+        <div class="logo">
+            GREEN<span>LEAF.</span>
+        </div>
+
+        <nav class="navigation" id="navigation">
+
+            <button class="menu-close" id="menuClose" aria-label="Закрыть меню">
+                ×
+            </button>
+
+            <a href="#home">Главная</a>
+            <a href="#menu">Меню</a>
+            <a href="#about">О нас</a>
+
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+            ☰
+        </button>
+
+    </header>
+
+
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+
+        <p class="hero-label">НАТУРАЛЬНЫЙ ЧАЙ И КОФЕ</p>
+
+        <h1>
+            Добро пожаловать<br>
+            в GREEN LEAF
+        </h1>
+
+        <p class="hero-description">
+            Открой для себя мир натурального чая,
+            ароматного кофе и настоящего уюта.
+        </p>
+
+    </section>
+
+
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p>МЕНЮ</p>
+            <h2>Вкус природы</h2>
+            <span>Открой для себя любимый напиток</span>
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- Карточка 1 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/matcha.png') }}" alt="Матча">
+                <div class="card-content">
+                    <h3>Матча</h3>
+                    <p class="price">390 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Японский зелёный чай матча, горячая вода.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/earl-grey.png') }}" alt="Эрл Грей"
+                    style="object-position: center 40%;">
+                <div class="card-content">
+                    <h3>Эрл Грей</h3>
+                    <p class="price">290 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Чёрный чай с ароматом бергамота.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 3 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/jasmine.png') }}" alt="Жасминовый чай">
+                <div class="card-content">
+                    <h3>Жасминовый чай</h3>
+                    <p class="price">320 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Зелёный чай и ароматные цветы жасмина.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 4 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/hibiscus.png') }}" alt="Каркаде">
+                <div class="card-content">
+                    <h3>Каркаде</h3>
+                    <p class="price">270 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Лепестки гибискуса с насыщенным фруктовым вкусом.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 5 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/chai-latte.png') }}" alt="Чай латте"
+                    style="object-position: center 30%;">
+                <div class="card-content">
+                    <h3>Чай латте</h3>
+                    <p class="price">350 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Чёрный чай, молоко, корица и специи.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+            <div class="menu-card">
+                <img src="{{ url_for('static', filename='images/green-tea.png') }}" alt="Зелёный чай">
+                <div class="card-content">
+                    <h3>Зелёный чай</h3>
+                    <p class="price">280 ₽</p>
+                    <button class="details-button">Состав ↓</button>
+                    <div class="details">
+                        Листовой зелёный чай с мягким вкусом.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Раздел о кафе -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <p class="about-label">НАША ИСТОРИЯ</p>
+
+            <h2>Больше, чем просто чай и кофе</h2>
+
+            <p class="about-description">
+                GREEN LEAF — это место, где можно замедлиться,
+                насладиться любимым напитком и отдохнуть от
+                повседневной суеты.
+
+                Мы вдохновляемся природой, ценим уютную атмосферу
+                и верим, что приятные моменты начинаются с мелочей.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ПОДВАЛ САЙТА -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                GREEN<span>LEAF.</span>
+            </div>
+
+            <p>Натуральный чай, ароматный кофе и уют.</p>
+
+            <div class="footer-links">
+                <a href="#home">Главная</a>
+                <a href="#menu">Меню</a>
+                <a href="#about"
+                    onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'}); return false;">О
+                    нас</a>
+            </div>
+
+        </div>
+
+    </footer>
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
